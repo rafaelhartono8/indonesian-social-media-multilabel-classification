@@ -1,0 +1,12 @@
+kagglehub
+kaggle
+iterative-stratification
+optuna
+scikit-learn
+pandas
+numpy
+joblib
+python-dotenv
+tqdm
+matplotlib
+seaborn
